@@ -1351,6 +1351,7 @@ namespace FacturacionAPI.Services
                 };
             }
 
+            /*
             if (!EsCorreoExentoMesCurso(mailUsuario))
             {
                 string mesActual = DateTime.Now.ToString("yyyy/MM", CultureInfo.InvariantCulture);
@@ -1363,6 +1364,7 @@ namespace FacturacionAPI.Services
                     };
                 }
             }
+            */
 
             var facturables = activas
                 .Where(p => !p.Tipo.Trim().Equals("Servicio", StringComparison.OrdinalIgnoreCase))
